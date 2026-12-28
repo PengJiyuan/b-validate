@@ -192,6 +192,10 @@ Validate string's length
 
 Validate whether string is match regex pattern.
 
+#### .whitespace()
+
+Reject strings made up entirely of whitespace. Use `required` to reject empty strings too.
+
 #### .uppercase
 
 Validate whether string is uppercase.

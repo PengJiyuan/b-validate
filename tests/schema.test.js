@@ -156,3 +156,14 @@ it('test rules.ignoreEMPTYString=false', () => {
     }
   );
 });
+
+it('checks whitespace only when enabled', () => {
+  const schema = new Schema({
+    name: [{ type: 'string', whitespace: true }],
+    note: [{ type: 'string', whitespace: false }],
+  });
+  schema.validate({ name: ' \t\n', note: ' ' }, (errors) => {
+    expect(Object.keys(errors)).toEqual(['name']);
+    expect(errors.name.message).toBe('name cannot be only whitespace');
+  });
+});

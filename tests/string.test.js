@@ -52,3 +52,9 @@ it('string.lowercase', () => {
   expect(bv('hello world').string.lowercase.end).toBe(null);
   expect(bv('Hello world').string.lowercase.end.message).toBe('`Hello world` must be all lowercased');
 });
+
+it('rejects whitespace without requiring a value or trimming text', () => {
+  expect(bv('\u3000').string.whitespace().end).not.toBe(null);
+  expect(bv('').string.whitespace().end).toBe(null);
+  expect(bv(' a ').string.whitespace().length(3).end).toBe(null);
+});

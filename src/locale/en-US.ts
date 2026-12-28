@@ -25,6 +25,7 @@ export default {
     minLength: '#{field} must be at least #{minLength} characters',
     length: '#{field} must be exactly #{length} characters',
     match: '`#{value}` does not match pattern #{pattern}',
+    whitespace: '#{field} cannot be only whitespace',
     uppercase: '`#{value}` must be all uppercase',
     lowercase: '`#{value}` must be all lowercased',
   },

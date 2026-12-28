@@ -31,6 +31,7 @@ export default {
     maxLength: '字符数最多为 #{maxLength}',
     length: '字符数必须是 #{length}',
     match: '`#{value}` 不符合模式 #{pattern}',
+    whitespace: '#{field} 不能全是空白字符',
     uppercase: '`#{value}` 必须全大写',
     lowercase: '`#{value}` 必须全小写',
   },
