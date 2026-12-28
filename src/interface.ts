@@ -62,6 +62,7 @@ export type SchemaRuleType = {
   minLength?: number; // string or array
   pattern?: RegExp;
   length?: number; // string or array
+  whitespace?: boolean;
   uppercase?: boolean;
   lowercase?: boolean;
   // number

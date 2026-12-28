@@ -49,6 +49,12 @@ class StringValidator extends Base {
     );
   }
 
+  whitespace(enabled = true) {
+    return enabled && isString(this.obj) && this.obj.length > 0
+      ? this.validate(this.obj.trim().length > 0, this.getValidateMsg('string.whitespace'))
+      : this;
+  }
+
   get uppercase(): StringValidator {
     return this.obj
       ? this.validate(this.obj.toUpperCase() === this.obj, this.getValidateMsg('string.uppercase'))
